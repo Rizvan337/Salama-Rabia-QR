@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Business Documents Portal – SALAMA RABIA TRADING</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    body {
+      background: #f3f5f9;
+      padding: 20px 10px;
+      color: #1f2937;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: auto;
+    }
+
+    /* Header */
+    .header {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo {
+      width: 75px;
+      height: 75px;
+      object-fit: contain;
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      padding: 8px;
+      border-radius: 10px;
+    }
+
+    .company-info h1 {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .company-info p {
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+
+    .shop-meta {
+      display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+  align-items: center;
+}
+
+.meta-badge {
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.meta-location {
+  background: #fff;
+  border: 1px dashed #e5e7eb;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+    /* Notice Bar */
+    .notice {
+      background: #fff8e1;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      padding: 12px 15px;
+      border-radius: 10px;
+      font-size: 13px;
+      margin-bottom: 20px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    /* Section Title */
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 20px 0 10px;
+      padding-left: 3px;
+    }
+
+    /* Gallery */
+    .doc-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 15px;
+    }
+
+    .doc-item {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+      cursor: pointer;
+    }
+
+    .doc-item h3 {
+      font-size: 15px;
+      margin-bottom: 10px;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    .doc-item img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: contain;
+      border: 1px solid #f1f5f9;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 30px;
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      font-size: 12px;
+      color: #6b7280;
+      text-align: center;
+    }
+
+    /* Fullscreen Image Modal */
+    .image-modal {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.87);
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 10px;
+    }
+
+    .image-modal img {
+      max-width: 95%;
+      max-height: 90%;
+      border-radius: 10px;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 20px;
+      right: 25px;
+      font-size: 35px;
+      color: white;
+      cursor: pointer;
+      background: rgba(0,0,0,0.6);
+      padding: 4px 14px;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-left">
+      <div class="company-info">
+        <h1>SALAMA RABIA TRADING</h1>
+        <div class="shop-meta">
+          <span class="meta-badge">Shop No: 228</span>
+          <span class="meta-location">Naif Souq, Dubai</span>
+        </div>
+        
+      </div>
+      
+    </div>
+  </div>
+
+  <!-- OFFICIAL NOTICE -->
+  <div class="notice">
+    This portal provides business verification for reference purposes. 
+  Unauthorized access or use of the information is strictly prohibited.
+  </div>
+
+  <!-- SHOP PHOTO -->
+  <h2 class="section-title">Shop Image</h2>
+  <div class="doc-gallery">
+    <div class="doc-item">
+      <h3>Shop View</h3>
+      <img src="docs/" alt="Shop Image">
+    </div>
+  </div>
+
+  <!-- DOCUMENTS -->
+  <h2 class="section-title">Registered Business Documents</h2>
+  <div class="doc-gallery">
+
+    <div class="doc-item">
+      <h3>Commercial License</h3>
+      <img src="docs/commerciallicensesalama.jpg" alt="Commercial License">
+    </div>
+
+    <div class="doc-item">
+      <h3>Tenancy Contract</h3>
+      <img src="docs/tenancyContractsalama.jpg" alt="Tenancy Contract">
+    </div>
+
+    <div class="doc-item">
+      <h3>Tenancy Registration Certificate</h3>
+      <img src="docs/tenancycontractregistrationcertificate.jpg" alt="Tenancy Certificate">
+    </div>
+
+    <!-- <div class="doc-item">
+      <h3>Employee Contract</h3>
+      <img src="docs/ashrafEmployeeContract.jpeg" alt="Employee Contract">
+    </div> -->
+
+    <div class="doc-item">
+      <h3>Employee Emirates ID (Front)</h3>
+      <img src="docs/emidabdusalamsalamafr.jpeg" alt="Emirates ID Front">
+    </div>
+
+    <div class="doc-item">
+      <h3>Employee Emirates ID (Back)</h3>
+      <img src="docs/emidabdusalamsalamaback.jpeg" alt="Emirates ID Back">
+    </div>
+
+    <div class="doc-item">
+      <h3>Employee Emirates ID (Front)</h3>
+      <img src="docs/emidafsalsalamafr.jpeg" alt="Emirates ID Front">
+    </div>
+
+    <div class="doc-item">
+      <h3>Employee Emirates ID (Back)</h3>
+      <img src="docs/emidafsalsalamaback.jpeg" alt="Emirates ID Back">
+    </div>
+
+    <!-- <div class="doc-item">
+      <h3>Labour Card</h3>
+      <img src="docs/abdulnasereidfr.jpeg" alt="Emirates ID Front">
+    </div>
+
+    <div class="doc-item">
+      <h3>Labour Card</h3>
+      <img src="docs/ashrafeidfr.jpeg" alt="Emirates ID Front">
+    </div>
+
+    <div class="doc-item">
+      <h3>Employee Visa</h3>
+      <img src="docs/abdulnaseriqama.jpeg" alt="Owner Visa">
+    </div> -->
+
+    <!-- Add more documents as needed -->
+
+    <div class="doc-item">
+        <h3>Employee Emirates ID (Front)</h3>
+        <img src="docs/emidhydrusalamafr.jpeg" alt="Emirates ID Front">
+      </div>
+  
+      <div class="doc-item">
+        <h3>Employee Emirates ID (Back)</h3>
+        <img src="docs/emidhydrusalamaback.jpeg" alt="Emirates ID Back">
+      </div>
+
+      <div class="doc-item">
+        <h3>Employee Emirates ID (Front)</h3>
+        <img src="docs/emidrazaksalamafr.jpg" alt="Emirates ID Front">
+      </div>
+  
+      <div class="doc-item">
+        <h3>Employee Emirates ID (Back)</h3>
+        <img src="docs/emidrazaksalamaback.jpg" alt="Emirates ID Back">
+      </div>
+
+      <div class="doc-item">
+        <h3>Employee Emirates ID (Front)</h3>
+        <img src="docs/emidsabiqsalamafr.jpeg" alt="Emirates ID Front">
+      </div>
+  
+      <div class="doc-item">
+        <h3>Employee Emirates ID (Back)</h3>
+        <img src="docs/emidsabiqsalamaback.jpeg" alt="Emirates ID Back">
+      </div>
+
+
+      <div class="doc-item">
+        <h3>Employee Emirates ID (Front)</h3>
+        <img src="docs/emidsubairsalamafr.jpeg" alt="Emirates ID Front">
+      </div>
+  
+      <div class="doc-item">
+        <h3>Employee Emirates ID (Back)</h3>
+        <img src="docs/emidsubairsalamaback.jpeg" alt="Emirates ID Back">
+      </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    © 2025 Company Verification Portal. All documents are provided for authorized reference purposes only.
+  </div>
+  </div>
+
+</div>
+
+
+<!-- IMAGE MODAL -->
+<div id="imageModal" class="image-modal">
+  <span class="close-btn" onclick="closeImage()">&times;</span>
+  <img id="fullImage" src="">
+</div>
+
+<script>
+  const modal = document.getElementById("imageModal");
+  const fullImage = document.getElementById("fullImage");
+
+  document.querySelectorAll(".doc-item img").forEach(img => {
+    img.addEventListener("click", function () {
+      modal.style.display = "flex";
+      fullImage.src = this.src;
+    });
+  });
+
+  function closeImage() {
+    modal.style.display = "none";
+    fullImage.src = "";
+  }
+
+  modal.addEventListener("click", function (e) {
+    if (e.target === modal) closeImage();
+  });
+
+</script>
+
+</body>
+</html>
